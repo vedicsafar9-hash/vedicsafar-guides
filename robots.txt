@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vedicsafar9-hash.github.io/vedicsafar-guides/sitemap.xml
